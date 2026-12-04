@@ -11,7 +11,7 @@ Tool Status Checklist
      - Progress
    * - 1
      - `adm <https://github.com/DataistOS/adm>`_
-     - 0.2.0
+     - 0.2.1
      - 40%
    * - 2
      - `argenix <https://github.com/DataistOS/argenix>`_
@@ -63,8 +63,8 @@ Tool Status Checklist
      - 5%
    * - 14
      - `daftarche <https://github.com/DataistOS/daftarche>`_
-     - 0.1.0
-     - 30%
+     - 0.4.3
+     - 60%
    * - 15
      - `damavand <https://github.com/DataistOS/damavand>`_
      - 0.0.1
@@ -87,7 +87,7 @@ Tool Status Checklist
      - 40%
    * - 20
      - `dataflow <https://github.com/DataistOS/dataflow>`_
-     - 0.1.0
+     - 0.1.1
      - 30%
    * - 21
      - `dataism_art <https://github.com/DataistOS/dataism_art>`_
@@ -95,8 +95,8 @@ Tool Status Checklist
      - 5%
    * - 22
      - `dataiso <https://github.com/DataistOS/dataiso>`_
-     - 0.1.0
-     - 30%
+     - 0.3.0
+     - 50%
    * - 23
      - `dataistbox <https://github.com/DataistOS/dataistbox>`_
      - 0.0.1
@@ -107,12 +107,12 @@ Tool Status Checklist
      - 5%
    * - 25
      - `datapack <https://github.com/DataistOS/datapack>`_
-     - 0.5.0
-     - 70%
+     - 0.6.2
+     - 80%
    * - 26
      - `datapackverse <https://github.com/DataistOS/datapackverse>`_
-     - 0.3.7
-     - 50%
+     - 0.4.0
+     - 60%
    * - 27
      - `datasync <https://github.com/DataistOS/datasync>`_
      - 0.0.1
@@ -147,7 +147,7 @@ Tool Status Checklist
      - 5%
    * - 35
      - `dpic <https://github.com/DataistOS/dpic>`_
-     - 0.6.4
+     - 0.6.6
      - 80%
    * - 36
      - `dpos <https://github.com/DataistOS/dpos>`_
@@ -207,8 +207,8 @@ Tool Status Checklist
      - 5%
    * - 50
      - `humanager <https://github.com/DataistOS/humanager>`_
-     - 0.0.1
-     - 5%
+     - 0.2.0
+     - 40%
    * - 51
      - `hyperaryaland <https://github.com/DataistOS/hyperaryaland>`_
      - 0.1.0
@@ -459,8 +459,8 @@ Tool Status Checklist
      - 5%
    * - 113
      - `upupa <https://github.com/DataistOS/upupa>`_
-     - 0.5.3
-     - 70%
+     - 0.6.3
+     - 80%
    * - 114
      - `vangah <https://github.com/DataistOS/vangah>`_
      - 0.0.1
@@ -499,18 +499,17 @@ Tool Status Checklist
      - 15%
 .. admonition:: Dataist Distribution Health
 
-   Overall Ecosystem Progress: **12.7%**
+   Overall Ecosystem Progress: **13.6%**
 
 Category Breakdown
 ------------------
 
 - **Auzar**: 12.0%
-- **SSOT**: 28.8%
-- **Dataist**: 8.7%
+- **SSOT**: 29.6%
+- **Dataist**: 10.4%
 - **Extensions**: 5.0%
 - **Sima**: 13.3%
-- **Foundation**: 21.7%
-- **v2rayGUI**: 30.0%
+- **Foundation**: 28.3%
 - **Games**: 5.0%
 - **Datavore**: 6.9%
 - **Damavand**: 5.0%
