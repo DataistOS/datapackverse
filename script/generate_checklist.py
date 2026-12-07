@@ -9,6 +9,7 @@ import json
 import urllib.request
 import urllib.error
 from collections import defaultdict
+from pathlib import Path
 import sys
 
 # Constants for console styling
@@ -17,6 +18,9 @@ BLUE = "\033[94m"
 RED = "\033[91m"
 BOLD = "\033[1m"
 RESET = "\033[0m"
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+ASSETS_DIR = BASE_DIR / "assets"
 
 def print_progress(iteration, total, tool_name):
     """Displays a dynamic progress bar in the terminal."""
@@ -53,7 +57,9 @@ def get_remote_version(tool_name):
 
 def update_and_generate():
     """Orchestrates version synchronization and report generation."""
-    json_path = 'tools.json'
+    json_path = ASSETS_DIR / 'tools.json'
+    rst_path = ASSETS_DIR / 'checklist.rst'
+
     with open(json_path, 'r', encoding='utf-8') as f:
         tools = json.load(f)
 
@@ -102,7 +108,7 @@ def update_and_generate():
               f"   Overall Ecosystem Progress: **{total_score/len(tools):.1f}%**\n\n"
               f"Category Breakdown\n------------------\n\n{cat_breakdown}")
 
-    with open('checklist.rst', 'w', encoding='utf-8') as f:
+    with open(rst_path, 'w', encoding='utf-8') as f:
         f.write(header + "\n".join(rows) + footer)
 
     print(f"{GREEN}✅ Sync Complete! Ecosystem Health: {total_score/len(tools):.1f}%{RESET}")

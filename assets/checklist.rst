@@ -95,8 +95,8 @@ Tool Status Checklist
      - 5%
    * - 22
      - `dataiso <https://github.com/DataistOS/dataiso>`_
-     - 0.3.0
-     - 50%
+     - 0.5.0
+     - 70%
    * - 23
      - `dataistbox <https://github.com/DataistOS/dataistbox>`_
      - 0.0.1
@@ -111,7 +111,7 @@ Tool Status Checklist
      - 80%
    * - 26
      - `datapackverse <https://github.com/DataistOS/datapackverse>`_
-     - 0.4.0
+     - 0.4.1
      - 60%
    * - 27
      - `datasync <https://github.com/DataistOS/datasync>`_
@@ -159,7 +159,7 @@ Tool Status Checklist
      - 5%
    * - 38
      - `estahban_city <https://github.com/DataistOS/estahban_city>`_
-     - 0.7.4
+     - 0.7.5
      - 90%
    * - 39
      - `estelamat <https://github.com/DataistOS/estelamat>`_
@@ -207,7 +207,7 @@ Tool Status Checklist
      - 5%
    * - 50
      - `humanager <https://github.com/DataistOS/humanager>`_
-     - 0.2.0
+     - 0.2.1
      - 40%
    * - 51
      - `hyperaryaland <https://github.com/DataistOS/hyperaryaland>`_
@@ -287,7 +287,7 @@ Tool Status Checklist
      - 5%
    * - 70
      - `my_estahban_city <https://github.com/DataistOS/my_estahban_city>`_
-     - 0.9.5
+     - 0.9.6
      - 90%
    * - 71
      - `negar <https://github.com/DataistOS/negar>`_
@@ -459,7 +459,7 @@ Tool Status Checklist
      - 5%
    * - 113
      - `upupa <https://github.com/DataistOS/upupa>`_
-     - 0.6.3
+     - 0.6.5
      - 80%
    * - 114
      - `vangah <https://github.com/DataistOS/vangah>`_
@@ -499,7 +499,7 @@ Tool Status Checklist
      - 15%
 .. admonition:: Dataist Distribution Health
 
-   Overall Ecosystem Progress: **13.6%**
+   Overall Ecosystem Progress: **13.8%**
 
 Category Breakdown
 ------------------
@@ -509,7 +509,7 @@ Category Breakdown
 - **Dataist**: 10.4%
 - **Extensions**: 5.0%
 - **Sima**: 13.3%
-- **Foundation**: 28.3%
+- **Foundation**: 35.0%
 - **Games**: 5.0%
 - **Datavore**: 6.9%
 - **Damavand**: 5.0%

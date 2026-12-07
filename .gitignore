@@ -1,13 +1,175 @@
-# OS generated files
+# ==============================================================================
+# Datapackverse Repository .gitignore
+# Covers Flutter/Dart, Python tooling, IDEs, OS artifacts, and local secrets.
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# Operating System Artifacts
+# ------------------------------------------------------------------------------
 .DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
 Thumbs.db
 ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*~
+.directory
+.fuse_hidden*
+.nfs*
 
-# Editor configurations
+# ------------------------------------------------------------------------------
+# IDEs and Editor Configurations
+# ------------------------------------------------------------------------------
+# Visual Studio Code
 .vscode/
-.idea/
-*.swp
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.history/
 
-# Logs and temp files
+# JetBrains (Android Studio / IntelliJ / PyCharm)
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Vim / Neovim / Emacs
+*.swp
+*.swo
+*.swn
+*#
+.#*
+
+# ------------------------------------------------------------------------------
+# Environment, Secrets, and Local Configs
+# ------------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.jks
+*.keystore
+key.properties
+local.properties
+
+# ------------------------------------------------------------------------------
+# Logs, Caches, and Temporary Files
+# ------------------------------------------------------------------------------
 *.log
+logs/
 tmp/
+temp/
+.cache/
+*.tmp
+*.bak
+
+# ------------------------------------------------------------------------------
+# Dart & Flutter Core
+# ------------------------------------------------------------------------------
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+doc/api/
+flutter_*.png
+linked_*.ds
+unlinked.ds
+unlinked_spec.ds
+
+# Symbolication & Obfuscation maps
+app.*.symbols
+app.*.map.json
+
+# ------------------------------------------------------------------------------
+# Flutter Platform Specific
+# ------------------------------------------------------------------------------
+# Android
+android/app/debug
+android/app/profile
+android/app/release
+android/.gradle/
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+
+# iOS & macOS
+**/ios/**/*.mode1v3
+**/ios/**/*.mode2v3
+**/ios/**/*.moved-aside
+**/ios/**/*.pbxuser
+**/ios/**/*.perspectivev3
+**/ios/**/*sync/
+**/ios/**/.sconsign.dblite
+**/ios/**/.tags*
+**/ios/**/.vagrant/
+**/ios/**/DerivedData/
+**/ios/**/Icon?
+**/ios/**/Pods/
+**/ios/**/.symlinks/
+**/ios/**/profile
+**/ios/**/xcuserdata
+**/ios/.generated/
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/flutter_assets/
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/macos/Pods/
+**/macos/**/xcuserdata/
+
+# Linux & Windows
+**/linux/flutter/ephemeral/
+**/windows/flutter/ephemeral/
+
+# Web
+**/web/flutter_service_worker.js
+
+# ------------------------------------------------------------------------------
+# Python Tooling (for script/generate_checklist.py)
+# ------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/

@@ -1,0 +1,48 @@
+# General Section (Metadata)
+name: datapackverse
+homepage: https://datapackverse.dataist.ir/
+repository: https://github.com/DataistOS/datapackverse
+issue_tracker: https://github.com/DataistOS/datapackverse/issues
+documentation: https://dpic.dataist.ir/heuristic/_source/category/tools/datapackverse.html
+description: "Datapackverse: The Intelligence Engine & Visual Registry for Dataist Ecosystem"
+publish_to: 'none'
+version: 0.1.0+1
+
+# Environment
+environment:
+  sdk: ^3.8.1
+
+# Dependencies
+dependencies:
+  # Flutter SDK & Localization
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # UI Icons
+  cupertino_icons: ^1.0.8
+
+# Development Dependencies
+dev_dependencies:
+  # Flutter Testing SDK
+  flutter_test:
+    sdk: flutter
+
+  # Linting & Code Style
+  flutter_lints: ^5.0.0
+
+# Flutter specific configurations
+flutter:
+  uses-material-design: true
+
+  # Assets & Fonts
+  assets:
+    - assets/tools.json
+    - assets/checklist.rst
+    - assets/fonts/vazir.ttf
+
+  fonts:
+    - family: vazir
+      fonts:
+        - asset: assets/fonts/vazir.ttf
