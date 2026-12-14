@@ -63,7 +63,7 @@ Tool Status Checklist
      - 5%
    * - 14
      - `daftarche <https://github.com/DataistOS/daftarche>`_
-     - 0.4.3
+     - 0.4.7
      - 60%
    * - 15
      - `damavand <https://github.com/DataistOS/damavand>`_
@@ -95,7 +95,7 @@ Tool Status Checklist
      - 5%
    * - 22
      - `dataiso <https://github.com/DataistOS/dataiso>`_
-     - 0.5.0
+     - 0.5.2
      - 70%
    * - 23
      - `dataistbox <https://github.com/DataistOS/dataistbox>`_
@@ -111,7 +111,7 @@ Tool Status Checklist
      - 80%
    * - 26
      - `datapackverse <https://github.com/DataistOS/datapackverse>`_
-     - 0.5.0
+     - 0.5.1
      - 70%
    * - 27
      - `datasync <https://github.com/DataistOS/datasync>`_
@@ -159,7 +159,7 @@ Tool Status Checklist
      - 5%
    * - 38
      - `estahban_city <https://github.com/DataistOS/estahban_city>`_
-     - 0.7.5
+     - 0.7.6
      - 90%
    * - 39
      - `estelamat <https://github.com/DataistOS/estelamat>`_
@@ -207,7 +207,7 @@ Tool Status Checklist
      - 5%
    * - 50
      - `humanager <https://github.com/DataistOS/humanager>`_
-     - 0.2.1
+     - 0.2.2
      - 40%
    * - 51
      - `hyperaryaland <https://github.com/DataistOS/hyperaryaland>`_
@@ -379,7 +379,7 @@ Tool Status Checklist
      - 5%
    * - 93
      - `residname <https://github.com/DataistOS/residname>`_
-     - 0.2.0
+     - 0.2.2
      - 40%
    * - 94
      - `rokhdad <https://github.com/DataistOS/rokhdad>`_
@@ -459,7 +459,7 @@ Tool Status Checklist
      - 5%
    * - 113
      - `upupa <https://github.com/DataistOS/upupa>`_
-     - 0.7.8
+     - 0.9.3
      - 90%
    * - 114
      - `vangah <https://github.com/DataistOS/vangah>`_
@@ -471,7 +471,7 @@ Tool Status Checklist
      - 5%
    * - 116
      - `vazh <https://github.com/DataistOS/vazh>`_
-     - 0.1.0
+     - 0.1.1
      - 30%
    * - 117
      - `veys <https://github.com/DataistOS/veys>`_
