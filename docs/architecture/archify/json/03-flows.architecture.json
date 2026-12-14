@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "datapackverse — Sync & Reporting Flow",
+    "subtitle": "Fetching remote versions, computing semver progress, updating tools.json, and building checklist.rst",
+    "output": "docs/architecture/archify/html/03-flows.html"
+  },
+  "components": [
+    {
+      "id": "fetch_versions",
+      "type": "external",
+      "label": "Fetch Remote VERSION",
+      "sublabel": "Query raw GitHub heuristic branch",
+      "pos": [45, 195],
+      "size": [220, 65],
+      "tag": "step 1"
+    },
+    {
+      "id": "calc_progress",
+      "type": "backend",
+      "label": "Calculate Semver Progress",
+      "sublabel": "Score tools & group by category",
+      "pos": [325, 195],
+      "size": [225, 65],
+      "tag": "step 2"
+    },
+    {
+      "id": "save_tools_json",
+      "type": "database",
+      "label": "Update assets/tools.json",
+      "sublabel": "Persist synced tool versions",
+      "pos": [610, 115],
+      "size": [225, 65],
+      "tag": "step 3"
+    },
+    {
+      "id": "emit_checklist_rst",
+      "type": "backend",
+      "label": "Generate checklist.rst",
+      "sublabel": "List-table, health & category stats",
+      "pos": [610, 290],
+      "size": [225, 65],
+      "tag": "step 4"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Synchronization Pipeline",
+      "wraps": ["fetch_versions", "calc_progress", "save_tools_json", "emit_checklist_rst"]
+    }
+  ],
+  "connections": [
+    {
+      "from": "fetch_versions",
+      "to": "calc_progress",
+      "label": "version strings",
+      "variant": "emphasis",
+      "labelDy": -26
+    },
+    {
+      "from": "calc_progress",
+      "to": "save_tools_json",
+      "label": "updated entries",
+      "variant": "emphasis",
+      "labelAt": [580, 96]
+    },
+    {
+      "from": "calc_progress",
+      "to": "emit_checklist_rst",
+      "label": "stats & health",
+      "variant": "dashed"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Automated Health Scoring",
+      "items": [
+        "Maps major, minor, and patch versions into percentage progress per tool and category",
+        "Emits a formatted reStructuredText status table alongside updated JSON records"
+      ]
+    }
+  ]
+}

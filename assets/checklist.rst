@@ -15,8 +15,8 @@ Tool Status Checklist
      - 40%
    * - 2
      - `argenix <https://github.com/DataistOS/argenix>`_
-     - 0.0.3
-     - 15%
+     - 0.1.0
+     - 30%
    * - 3
      - `asha <https://github.com/DataistOS/asha>`_
      - 0.2.0
@@ -111,8 +111,8 @@ Tool Status Checklist
      - 80%
    * - 26
      - `datapackverse <https://github.com/DataistOS/datapackverse>`_
-     - 0.4.1
-     - 60%
+     - 0.5.0
+     - 70%
    * - 27
      - `datasync <https://github.com/DataistOS/datasync>`_
      - 0.0.1
@@ -147,8 +147,8 @@ Tool Status Checklist
      - 5%
    * - 35
      - `dpic <https://github.com/DataistOS/dpic>`_
-     - 0.6.6
-     - 80%
+     - 0.7.0
+     - 90%
    * - 36
      - `dpos <https://github.com/DataistOS/dpos>`_
      - 0.0.1
@@ -251,8 +251,8 @@ Tool Status Checklist
      - 5%
    * - 61
      - `karan <https://github.com/DataistOS/karan>`_
-     - 0.1.0
-     - 30%
+     - 0.2.0
+     - 40%
    * - 62
      - `karnama <https://github.com/DataistOS/karnama>`_
      - 0.0.1
@@ -379,8 +379,8 @@ Tool Status Checklist
      - 5%
    * - 93
      - `residname <https://github.com/DataistOS/residname>`_
-     - 0.1.1
-     - 30%
+     - 0.2.0
+     - 40%
    * - 94
      - `rokhdad <https://github.com/DataistOS/rokhdad>`_
      - 0.0.1
@@ -459,8 +459,8 @@ Tool Status Checklist
      - 5%
    * - 113
      - `upupa <https://github.com/DataistOS/upupa>`_
-     - 0.6.5
-     - 80%
+     - 0.7.8
+     - 90%
    * - 114
      - `vangah <https://github.com/DataistOS/vangah>`_
      - 0.0.1
@@ -471,8 +471,8 @@ Tool Status Checklist
      - 5%
    * - 116
      - `vazh <https://github.com/DataistOS/vazh>`_
-     - 0.0.1
-     - 5%
+     - 0.1.0
+     - 30%
    * - 117
      - `veys <https://github.com/DataistOS/veys>`_
      - 0.0.1
@@ -499,19 +499,19 @@ Tool Status Checklist
      - 15%
 .. admonition:: Dataist Distribution Health
 
-   Overall Ecosystem Progress: **13.8%**
+   Overall Ecosystem Progress: **14.5%**
 
 Category Breakdown
 ------------------
 
 - **Auzar**: 12.0%
-- **SSOT**: 29.6%
-- **Dataist**: 10.4%
+- **SSOT**: 35.4%
+- **Dataist**: 10.5%
 - **Extensions**: 5.0%
 - **Sima**: 13.3%
 - **Foundation**: 35.0%
 - **Games**: 5.0%
-- **Datavore**: 6.9%
+- **Datavore**: 7.7%
 - **Damavand**: 5.0%
 - **Config**: 17.5%
 - **Dataist Box**: 5.0%

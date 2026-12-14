@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "datapackverse — Module & Asset Structure",
+    "subtitle": "Registry assets, Python sync generator, and Flutter models, services, screens, and widgets",
+    "output": "docs/architecture/archify/html/02-structure.html"
+  },
+  "components": [
+    {
+      "id": "dv_assets",
+      "type": "database",
+      "label": "assets/tools.json & .rst",
+      "sublabel": "Ecosystem catalog & checklist table",
+      "pos": [45, 120],
+      "size": [225, 65],
+      "tag": "assets"
+    },
+    {
+      "id": "dv_script",
+      "type": "backend",
+      "label": "script/generate_checklist.py",
+      "sublabel": "get_remote_version & progress calc",
+      "pos": [45, 295],
+      "size": [230, 65],
+      "tag": "generator"
+    },
+    {
+      "id": "dv_loader",
+      "type": "backend",
+      "label": "services/tools_loader_service.dart",
+      "sublabel": "Loads registry items into app",
+      "pos": [340, 120],
+      "size": [235, 65],
+      "tag": "service"
+    },
+    {
+      "id": "dv_model",
+      "type": "database",
+      "label": "models/tool_item.dart",
+      "sublabel": "Tool metadata & status model",
+      "pos": [340, 295],
+      "size": [220, 65],
+      "tag": "model"
+    },
+    {
+      "id": "dv_ui",
+      "type": "frontend",
+      "label": "screens/dashboard & widgets",
+      "sublabel": "summary_header · category · tool_tile",
+      "pos": [635, 120],
+      "size": [235, 65],
+      "tag": "ui layer"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "datapackverse Codebase Layout",
+      "wraps": ["dv_assets", "dv_script", "dv_loader", "dv_model", "dv_ui"]
+    }
+  ],
+  "connections": [
+    {
+      "from": "dv_script",
+      "to": "dv_assets",
+      "label": "write artifacts",
+      "variant": "emphasis"
+    },
+    {
+      "from": "dv_assets",
+      "to": "dv_loader",
+      "label": "read tools.json",
+      "variant": "emphasis",
+      "labelAt": [305, 96]
+    },
+    {
+      "from": "dv_loader",
+      "to": "dv_model",
+      "label": "map ToolItem",
+      "variant": "dashed"
+    },
+    {
+      "from": "dv_loader",
+      "to": "dv_ui",
+      "label": "bind dashboard",
+      "variant": "emphasis",
+      "labelAt": [605, 96]
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "Dashboard & Registry Separation",
+      "items": [
+        "Python generator updates tools.json and checklist.rst from remote repository versions",
+        "Flutter dashboard combines summary header, category progress cards, and per-tool tiles"
+      ]
+    }
+  ]
+}

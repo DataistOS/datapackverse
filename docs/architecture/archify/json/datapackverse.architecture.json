@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "datapackverse — Architecture Overview",
+    "subtitle": "Central software metadata registry, remote version sync, and Flutter dashboard for DataistOS",
+    "output": "docs/architecture/archify/html/datapackverse.html"
+  },
+  "components": [
+    {
+      "id": "dv_sync",
+      "type": "backend",
+      "label": "Version Sync & Generator",
+      "sublabel": "generate_checklist.py · GitHub versions",
+      "pos": [60, 180],
+      "size": [225, 65],
+      "tag": "sync"
+    },
+    {
+      "id": "dv_store",
+      "type": "database",
+      "label": "Registry & Status Assets",
+      "sublabel": "tools.json & checklist.rst",
+      "pos": [365, 180],
+      "size": [225, 65],
+      "tag": "ssot"
+    },
+    {
+      "id": "dv_ui",
+      "type": "frontend",
+      "label": "datapackverse Dashboard",
+      "sublabel": "Flutter · categories, health & tools",
+      "pos": [670, 180],
+      "size": [225, 65],
+      "tag": "dashboard"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "datapackverse End-to-End Architecture",
+      "wraps": ["dv_sync", "dv_store", "dv_ui"]
+    }
+  ],
+  "connections": [
+    {
+      "from": "dv_sync",
+      "to": "dv_store",
+      "label": "sync & report",
+      "variant": "emphasis"
+    },
+    {
+      "from": "dv_store",
+      "to": "dv_ui",
+      "label": "display status",
+      "variant": "emphasis"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Ecosystem Visibility",
+      "items": [
+        "Tracks releases across DataistOS repositories to support clients such as Datapack",
+        "Combines machine-readable JSON metadata with human-readable RST checklists and UI cards"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "datapackverse — Sync & Dashboard States",
+    "subtitle": "Synced remote version, missing VERSION fallback, category aggregates, and dashboard views",
+    "output": "docs/architecture/archify/html/04-states.html"
+  },
+  "components": [
+    {
+      "id": "sync_run_state",
+      "type": "backend",
+      "label": "Sync Execution",
+      "sublabel": "Iterate tools & track progress bar",
+      "pos": [50, 195],
+      "size": [215, 65],
+      "tag": "running"
+    },
+    {
+      "id": "version_synced",
+      "type": "database",
+      "label": "Remote Version Applied",
+      "sublabel": "Updated tool version & score",
+      "pos": [330, 115],
+      "size": [220, 65],
+      "tag": "synced"
+    },
+    {
+      "id": "missing_version_warn",
+      "type": "external",
+      "label": "Missing VERSION Warning",
+      "sublabel": "Keep existing & report repo warning",
+      "pos": [330, 290],
+      "size": [225, 65],
+      "tag": "fallback"
+    },
+    {
+      "id": "dashboard_view",
+      "type": "frontend",
+      "label": "Dashboard Metrics",
+      "sublabel": "Summary header, cards & tool tiles",
+      "pos": [615, 195],
+      "size": [220, 65],
+      "tag": "ui state"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Registry & UI States",
+      "wraps": ["sync_run_state", "version_synced", "missing_version_warn", "dashboard_view"]
+    }
+  ],
+  "connections": [
+    {
+      "from": "sync_run_state",
+      "to": "version_synced",
+      "label": "remote found",
+      "variant": "emphasis",
+      "labelDy": -26
+    },
+    {
+      "from": "sync_run_state",
+      "to": "missing_version_warn",
+      "label": "fetch failed",
+      "variant": "dashed"
+    },
+    {
+      "from": "version_synced",
+      "to": "dashboard_view",
+      "label": "publish state",
+      "variant": "emphasis",
+      "labelAt": [585, 172]
+    }
+  ],
+  "cards": [
+    {
+      "dot": "rose",
+      "title": "Resilient Remote Sync",
+      "items": [
+        "Repositories without a reachable VERSION file are collected into a warning list without aborting sync",
+        "Dashboard surfaces ecosystem progress across categories and individual tools"
+      ]
+    }
+  ]
+}

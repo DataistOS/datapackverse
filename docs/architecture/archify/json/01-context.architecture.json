@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "datapackverse — System Context & Boundaries",
+    "subtitle": "Central ecosystem registry, remote VERSION sync script, status assets, and Flutter dashboard",
+    "output": "docs/architecture/archify/html/01-context.html"
+  },
+  "components": [
+    {
+      "id": "ecosystem_repos",
+      "type": "external",
+      "label": "DataistOS GitHub Repos",
+      "sublabel": "heuristic/VERSION across tools",
+      "pos": [40, 200],
+      "size": [220, 65],
+      "tag": "remote ssot"
+    },
+    {
+      "id": "sync_script",
+      "type": "backend",
+      "label": "script/generate_checklist.py",
+      "sublabel": "Fetch versions, score & emit reports",
+      "pos": [325, 200],
+      "size": [230, 65],
+      "tag": "sync worker"
+    },
+    {
+      "id": "registry_assets",
+      "type": "database",
+      "label": "assets/tools.json & checklist.rst",
+      "sublabel": "Tool metadata, health & categories",
+      "pos": [620, 115],
+      "size": [235, 65],
+      "tag": "registry data"
+    },
+    {
+      "id": "dashboard_app",
+      "type": "frontend",
+      "label": "datapackverse Flutter UI",
+      "sublabel": "Dashboard, progress cards & tiles",
+      "pos": [620, 290],
+      "size": [235, 65],
+      "tag": "status ui"
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "datapackverse Registry System",
+      "wraps": ["sync_script", "registry_assets", "dashboard_app"]
+    }
+  ],
+  "connections": [
+    {
+      "from": "ecosystem_repos",
+      "to": "sync_script",
+      "label": "fetch VERSION",
+      "variant": "emphasis"
+    },
+    {
+      "from": "sync_script",
+      "to": "registry_assets",
+      "label": "update json & rst",
+      "variant": "emphasis",
+      "labelAt": [585, 96]
+    },
+    {
+      "from": "registry_assets",
+      "to": "dashboard_app",
+      "label": "render metrics",
+      "variant": "dashed"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Single Source of Truth",
+      "items": [
+        "Polls remote heuristic/VERSION files to keep tool versions and ecosystem health current",
+        "Feeds structured registry assets to status reports and the Flutter dashboard"
+      ]
+    }
+  ]
+}
