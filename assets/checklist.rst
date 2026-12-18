@@ -19,8 +19,8 @@ Tool Status Checklist
      - 30%
    * - 3
      - `asha <https://github.com/DataistOS/asha>`_
-     - 0.2.0
-     - 40%
+     - 0.3.1
+     - 50%
    * - 4
      - `avand <https://github.com/DataistOS/avand>`_
      - 0.0.1
@@ -39,12 +39,12 @@ Tool Status Checklist
      - 5%
    * - 8
      - `bluetoothctl <https://github.com/DataistOS/bluetoothctl>`_
-     - 0.0.1
-     - 5%
+     - 0.1.1
+     - 30%
    * - 9
      - `bon <https://github.com/DataistOS/bon>`_
-     - 0.1.0
-     - 30%
+     - 0.2.1
+     - 40%
    * - 10
      - `caspian <https://github.com/DataistOS/caspian>`_
      - 0.1.0
@@ -79,16 +79,16 @@ Tool Status Checklist
      - 5%
    * - 18
      - `dat <https://github.com/DataistOS/dat>`_
-     - 0.1.4
-     - 30%
+     - 0.2.1
+     - 40%
    * - 19
      - `databoss <https://github.com/DataistOS/databoss>`_
      - 0.2.0
      - 40%
    * - 20
      - `dataflow <https://github.com/DataistOS/dataflow>`_
-     - 0.1.1
-     - 30%
+     - 0.2.1
+     - 40%
    * - 21
      - `dataism_art <https://github.com/DataistOS/dataism_art>`_
      - 0.0.1
@@ -111,7 +111,7 @@ Tool Status Checklist
      - 80%
    * - 26
      - `datapackverse <https://github.com/DataistOS/datapackverse>`_
-     - 0.5.1
+     - 0.5.2
      - 70%
    * - 27
      - `datasync <https://github.com/DataistOS/datasync>`_
@@ -147,12 +147,12 @@ Tool Status Checklist
      - 5%
    * - 35
      - `dpic <https://github.com/DataistOS/dpic>`_
-     - 0.7.0
+     - 0.7.2
      - 90%
    * - 36
      - `dpos <https://github.com/DataistOS/dpos>`_
-     - 0.0.1
-     - 5%
+     - 0.1.6
+     - 30%
    * - 37
      - `drstrategies <https://github.com/DataistOS/drstrategies>`_
      - 0.0.1
@@ -287,7 +287,7 @@ Tool Status Checklist
      - 5%
    * - 70
      - `my_estahban_city <https://github.com/DataistOS/my_estahban_city>`_
-     - 0.9.6
+     - 0.9.8
      - 90%
    * - 71
      - `negar <https://github.com/DataistOS/negar>`_
@@ -451,8 +451,8 @@ Tool Status Checklist
      - 5%
    * - 111
      - `tikan <https://github.com/DataistOS/tikan>`_
-     - 0.0.1
-     - 5%
+     - 0.1.1
+     - 30%
    * - 112
      - `toosheh <https://github.com/DataistOS/toosheh>`_
      - 0.0.1
@@ -479,8 +479,8 @@ Tool Status Checklist
      - 5%
    * - 118
      - `vimand <https://github.com/DataistOS/vimand>`_
-     - 0.0.1
-     - 5%
+     - 0.1.5
+     - 30%
    * - 119
      - `vimist <https://github.com/DataistOS/vimist>`_
      - 0.0.1
@@ -499,21 +499,21 @@ Tool Status Checklist
      - 15%
 .. admonition:: Dataist Distribution Health
 
-   Overall Ecosystem Progress: **14.5%**
+   Overall Ecosystem Progress: **15.7%**
 
 Category Breakdown
 ------------------
 
-- **Auzar**: 12.0%
-- **SSOT**: 35.4%
-- **Dataist**: 10.5%
+- **Auzar**: 22.0%
+- **SSOT**: 37.1%
+- **Dataist**: 10.9%
 - **Extensions**: 5.0%
-- **Sima**: 13.3%
-- **Foundation**: 35.0%
+- **Sima**: 21.7%
+- **Foundation**: 38.3%
 - **Games**: 5.0%
 - **Datavore**: 7.7%
 - **Damavand**: 5.0%
-- **Config**: 17.5%
+- **Config**: 20.0%
 - **Dataist Box**: 5.0%
 - **Citizenship**: 90.0%
 - **Sahand**: 5.0%

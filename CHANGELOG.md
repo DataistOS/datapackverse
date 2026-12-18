@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.5.2] - 2026-12-18
+
+### Changed
+- Updated `assets/checklist.rst` to reflect the latest checklist items.
+- Updated `assets/tools.json` with the latest ecosystem tools data.
+
 ## [0.5.1] - 2026-12-14
 
 ### Added
